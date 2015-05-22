@@ -1,5 +1,5 @@
-Configuração Tracker - Modelo TK103B
-------------------------------------
+TK103B - Configuração Inicial
+-----------------------------
 * Inicializar Dispositivo
 ```
 begin123456
