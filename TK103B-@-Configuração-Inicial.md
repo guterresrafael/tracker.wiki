@@ -1,5 +1,3 @@
-TK103B - Configuração Inicial
------------------------------
 * Inicializar Dispositivo
 ```
 begin123456
