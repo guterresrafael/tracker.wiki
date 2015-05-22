@@ -1,6 +1,3 @@
-TK103B - Indicadores LED
-========================
-
 | LED           | Estado            | Descrição           |
 | :-------------|------------------ | -------------------:|
 | Vermelho      | Ligado            | Sem Sinal GSM       |
