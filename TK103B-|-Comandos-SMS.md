@@ -1,5 +1,3 @@
-# TK103B - Comandos SMS
-
 1. Configuração Dispositivo
 ---------------------------
 
