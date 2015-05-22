@@ -1,4 +1,4 @@
-# Lista de Comandos SMS (TK103B)
+# TK103B - Comandos SMS
 
 1. Configuração Dispositivo
 ---------------------------
